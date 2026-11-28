@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neuroglow"
+version = "0.1.0"
+description = "A dark-tech neural network architecture visualizer for PyTorch nn.Sequential models."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = [
+    "torch>=1.10.0",
+    "matplotlib>=3.5.0",
+    "numpy>=1.21.0"
+]
