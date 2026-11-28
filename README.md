@@ -13,7 +13,7 @@
 Clone the repository and install locally via `pip`:
 
 ```bash
-git clone https://github.com
+git clone [https://github.com/neuroglow-byte/NeuroGlow/tree/main](https://github.com/neuroglow-byte/NeuroGlow/tree/main)
 cd neuroglow
 pip install .
 ```
